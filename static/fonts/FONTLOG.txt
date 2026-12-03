@@ -1,0 +1,51 @@
+FONTLOG for Frigg Café Regular
+==============================
+
+This file records the history of the Frigg Café font software. It follows
+the FONTLOG convention recommended with the SIL Open Font License.
+
+
+Basic Font Information
+----------------------
+
+Frigg Café Regular is a display serif with calligraphic, pen-cut terminals.
+It was designed for cafés, restaurants, bars and lifestyle brands. Its
+signature is a contextual "wave": the second of two identical capitals
+automatically takes a flowing form (OpenType feature calt).
+
+Coverage: Latin (including Latin-1 and Latin Extended-A) and Cyrillic
+(including Bulgarian, Macedonian and Serbian forms). 489 characters,
+747 glyphs.
+
+Designer:  Arnaud Wilbrod
+Foundry:   Frigg Digital (Frigg Digital OÜ)
+Website:   https://friggcafe.com
+License:   SIL Open Font License 1.1, Reserved Font Name "Frigg Café"
+
+
+ChangeLog
+---------
+
+2026-11-07 (Arnaud Wilbrod / Frigg Digital)  Frigg Café Regular 1.000
+- First official public release.
+- 489 characters, 747 glyphs: Latin (basic, Latin-1, Latin Extended-A and
+  additional letters) and Cyrillic, figures (proportional and tabular),
+  punctuation, currency and common symbols.
+- The Frigg wave: contextual alternates (calt) give the second of two
+  identical capitals a flowing wave, with adapted forms so that the wave
+  stays clear of the neighbouring letters, also in almost all cases
+  where combining accents are typed separately (see README, Known
+  limitations).
+- Kerning, accent positioning (mark, mkmk), Bulgarian, Macedonian and
+  Serbian Cyrillic forms (locl), tabular figures (tnum).
+- Formats: OTF, TTF and WOFF2.
+
+Earlier development versions were not released publicly.
+
+
+Acknowledgements
+----------------
+
+Design: Arnaud Wilbrod (https://friggcafe.com).
+Production and testing tools: fontTools, HarfBuzz, FreeType, FontBakery,
+OpenType Sanitizer (OTS), Hyperglot, Chromium.

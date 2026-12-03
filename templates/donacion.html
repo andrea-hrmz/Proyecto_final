@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Donar</title>
+        <link rel="stylesheet" href="../static/css/style.css">
+    </head>
+    <body>
+
+        <aside class="barra-lateral">
+                <img src="../static/images/logo.jpg" alt="Granito de arena" class="logo">
+                <button class="btn-pagina-principal" onclick="window.location.href='/'"">Página principal</button>
+                <button class="btn-donar" onclick="window.location.href='/donar'">Donar</button>
+                <button class="btn-como-ayudar" onclick="window.location.href='/como-ayudar'">Cómo ayudar</button>
+        </aside>
+
+        <main class="contenido-principal">
+            <h1>Página de donación</h1>
+            <p>Gracias por tu interés en apoyar nuestra causa. Tu donación ayudará a financiar proyectos que protegen el medio ambiente y apoyan a organizaciones sin fines de lucro.</p>
+            <div class="contenedor-formulario">
+                <h2>Detalles de la tarjeta</h2>
+                <form action="{{ url_for('form_donacion') }}" method="POST">
+                    
+                    <!-- Nombre del titular -->
+                    <div class="grupo-input">
+                        <label for="nombre">Nombre en la tarjeta</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+                    </div>
+
+                    <!-- Número de la tarjeta -->
+                    <div class="grupo-input">
+                        <label for="numero">Número de tarjeta</label>
+                        <input type="text" id="numero" name="numero" placeholder="XXXX XXXX XXXX XXXX" maxlength="19" required>
+                    </div>
+
+                    <!-- Fecha de expiración y CVV -->
+                    <div class="grupo-input">
+                        <label for="expiracion">Fecha de expiración</label>
+                        <input type="text" id="expiracion" name="expiracion" placeholder="MM/AA" maxlength="5" required>
+                    </div>
+
+                    <div class="grupo-input">
+                        <label for="cvv">CVV</label>
+                        <input type="password" id="cvv" name="cvv" placeholder="123" maxlength="4" required>
+                    </div>
+
+                    <button type="submit" class="btn-pagar">Guardar / Pagar</button>
+                </form>
+</html>

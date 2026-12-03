@@ -1,0 +1,196 @@
+* {
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "Dafora";
+    src: url("../fonts/Dafora.otf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "FriggCafe-Regular";
+    src: url("../fonts/FriggCafe-Regular.otf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #dff5eb;
+    height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    color: #000000;
+    margin-top: 20px;
+    font-size: 5rem;
+    font-family: 'Dafora', sans-serif;
+}
+
+p {
+    color: #000000;
+    margin-top: 10px;
+    font-size: 1.2rem;
+    font-family: 'FriggCafe-Regular', sans-serif;
+}
+
+
+.barra-lateral {
+    background-color: #40cc6e;
+    background-size: cover;
+    padding: 20px;
+    width: 290px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    box-shadow: 2px 0 5px rgba(12, 196, 86, 0.773);
+}
+
+.contenido-principal {
+    margin-left: 290px;
+    padding: 20px;
+}
+
+.articulos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.articulos h3 {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+.articulos > div {
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.Greenpeace,
+.Cemda,
+.Azul,
+.FundacionCauce {
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    border: 2px solid #16a085;
+    border-radius: 15px;
+}
+
+.contenedor-formulario {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 1.4rem;
+    color: #333;
+    text-align: center;
+    font-family: 'Dafora', sans-serif;
+}
+
+h3 {
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    color: #333;
+    text-align: left;
+    font-family: 'Dafora', sans-serif;
+}
+
+h4 {
+    margin-bottom: 20px;
+    font-size: 2rem;
+    color: #333;
+    text-align: left;
+    font-family: 'Dafora', sans-serif;
+}
+
+.grupo-input {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.btn-pagar {
+    width: 100%;
+    padding: 12px;
+    background-color: #309b4c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.btn-pagar:hover {
+    background-color: #309b4c;
+}
+
+.greenpeace-btn,
+.cemda-btn,
+.azul-btn,
+.fundacion-cauce-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #309b4c;
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.btn-donar,
+.btn-pagina-principal,
+.btn-como-ayudar,
+.btn-hacer-donacion {
+    width: 100%;
+    padding: 12px;
+    background-color: #088833;
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+.btn-donar:hover,
+.btn-pagina-principal:hover,
+.btn-como-ayudar:hover,
+.btn-hacer-donacion:hover {
+    background-color: #44be7d;
+}
